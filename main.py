@@ -8,9 +8,8 @@ so it panicked and translated page one into tiny symbols.
 import os
 
 ENTRY = (
-    "I didn't jam your deadline — you sent it in a font I don't own, so I "
-    "panicked and translated page one into tiny bicycles, moons, and one "
-    "very confident arrow."
+    "I didn't jam your deadline. You sent it in a font I don't own, so "
+    "page one is now tiny bicycles, moons, and one very confident arrow."
 )
 
 
